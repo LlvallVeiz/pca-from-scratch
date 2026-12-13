@@ -1,0 +1,36 @@
+Hand example: points (1,2), (3,4), (5,6)
+mean            = [3.0000, 4.0000]
+covariance      = [[4, 4], [4, 4]]  (by hand)
+eigenvalues     = [8.0000, 0.0000]  (expect 8, 0)
+PC1             = [0.7071, 0.7071]  (expect 0.7071, 0.7071)
+PC2             = [-0.7071, 0.7071]
+explained ratio = [1.0000, 0.0000]
+PC1 scores      = [-2.8284, 0.0000, 2.8284]  (expect -2.8284, 0, 2.8284)
+recon MSE k=1   = 6.574e-32  (expect ~0: data is 1-D)
+
+Dataset: 300 samples x 6 features, 3 classes (seed 42)
+Jacobi sweeps to converge: 5
+
+ PC   eigenvalue   explained   cumulative
+PC1      27.0186     0.9082       0.9082
+PC2       2.2504     0.0756       0.9839
+PC3       0.1342     0.0045       0.9884
+PC4       0.1234     0.0041       0.9926
+PC5       0.1208     0.0041       0.9966
+PC6       0.1007     0.0034       1.0000
+
+PC1 loadings = [0.5943, 0.4981, 0.4617, 0.3609, 0.2021, 0.1199]
+PC2 loadings = [-0.0856, -0.4903, 0.3640, 0.5699, -0.5061, 0.1973]
+components for 90% variance: 1
+components for 95% variance: 2
+components for 99% variance: 4
+reconstruction MSE k=0: 4.941488
+reconstruction MSE k=1: 0.453401
+reconstruction MSE k=2: 0.079583
+reconstruction MSE k=3: 0.057295
+reconstruction MSE k=4: 0.036794
+reconstruction MSE k=5: 0.016735
+reconstruction MSE k=6: 0.000000
+
+wrote examples/projections.csv
+wrote examples/summary.json

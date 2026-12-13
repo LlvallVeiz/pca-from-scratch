@@ -1,0 +1,17 @@
+[package]
+name = "pca-from-scratch"
+version = "0.1.0"
+edition = "2021"
+description = "Principal Component Analysis from first principles in std-only Rust: centering, covariance, symmetric eigendecomposition via cyclic Jacobi rotations, explained variance, projection, reconstruction, and whitening."
+license = "MIT"
+readme = "README.md"
+keywords = ["machine-learning", "pca", "dimensionality-reduction", "eigendecomposition", "jacobi"]
+categories = ["science", "mathematics"]
+
+# Intentionally zero external dependencies: the linear algebra, the Jacobi
+# eigensolver, the PRNG, and the synthetic data generator are all implemented
+# from first principles on top of std.
+[dependencies]
+
+[profile.release]
+opt-level = 3
